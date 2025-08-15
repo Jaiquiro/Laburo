@@ -28,8 +28,8 @@ export default function DetalleTrabajoScreen() {
         </>
       )}
 
-      <Text style={styles.label}>Contacto:</Text>
-      <Text>{trabajo.contacto}</Text>
+
+
 
       {trabajo.ubicacion && (
         <>
